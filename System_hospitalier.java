@@ -33,14 +33,21 @@ public class System_hospitalier {
         System.out.println(comparaisonDonnees);
     }
 
-    private String analyserRequete(Requête requête) {
-        
+
+    public String analyserRequete(Requete requete) {
+        // Étape 4: Ajout de texte décrivant le fonctionnement 
+        String analyse = "Analyse des symptômes du patient : " + requete.getSymptomes();
+        System.out.println("Le système analyse la requête du patient...");
         return "requête analysée";
     }
 
-    private String comparerDonnes() {
-        
+    public String comparerDonnees(Requête requête) {
+        // Étape 4: Ajout de texte décrivant le fonctionnement 
+        String resultat = "Comparaison des symptômes avec la base de données hospitalière effectuée.";
+        System.out.println("Recherche de correspondances en cours...");
         return "Cluster trouvé";
     }
+
+
 
 }
